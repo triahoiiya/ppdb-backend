@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+mysql-connector-python
+pydantic
+pydantic-settings
+pyjwt
+python-multipart
+bcrypt
+python-dotenv
